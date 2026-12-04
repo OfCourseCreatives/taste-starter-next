@@ -88,3 +88,7 @@ Made for the Designing with Taste in the Age of AI workshop by Taylor McGhee, Of
 Course Creatives.
 
 Released under the [MIT License](LICENSE).
+
+## Came from the taste session?
+
+Put your taste profile and photos in `taste/`, then paste `prompts/00-taste-to-design-system.md`. Claude turns your taste into the brand's design system: colours from your photos, type, spacing and "never" rules, each tied to the photo it came from.

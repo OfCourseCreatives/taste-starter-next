@@ -11,6 +11,10 @@ Use this page if you work with Claude in the browser at claude.ai. It takes abou
 5. **Answer Claude's questions.** It asks one at a time. When it gives you a full updated file, copy it over the old file in your folder, then upload the new version to the Project so Claude sees it.
 6. **Preview.** See the Claude Code section below to run the site on your computer.
 
+## Came from the taste session?
+
+Also upload your taste profile (paste it into a file called `taste-profile.md`) and the photos you used. Claude will start from your taste. Or stay in that same chat and paste the second prompt in `prompts/00-taste-to-design-system.md`.
+
 ## The prompt to paste
 
 ```

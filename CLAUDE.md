@@ -20,12 +20,23 @@ The person is probably not a developer. Be warm, plain and patient. Explain any 
 
 Do them in order. If the person asks for a visual change before moves 01 to 03 are done, say which move is missing and offer to do it first.
 
+## If they bring their taste
+
+Many people come from a taste session where Claude read about 10 of their photos and wrote a taste profile. If `taste/` has a profile or photos in it, or they say they have one, use it:
+
+- It counts as their inspiration for move 01. Summarise what you see in their photos in five short lines, confirm it with them, and copy the key lines into `references/README.md`. Do not ask for sites they love unless they want to add some.
+- Do move 02 (the one goal) as normal.
+- In move 03, follow `prompts/00-taste-to-design-system.md`. Take colours from their photos, tie every rule to a photo or a line of their profile, and ask which parts of their taste fit their audience and which are just theirs. Only ask about what their taste does not already answer. Then update `app/tokens.css`.
+- If they pasted their taste into the chat instead of the folder, offer to save it as `taste/taste-profile.md` first.
+
+Their taste is the source. Never replace it with your own idea of good taste.
+
 ## When someone opens this repo: start the workshop yourself
 
 Whatever the person says first ("hi", "start", "help", anything), do this. Do not wait for them to find a prompt.
 
 1. **Greet them in two lines.** For example: "Hi, I'm Claude. I'll walk you through the seven moves from Designing with Taste in the Age of AI, one step at a time. We start with move 01: collecting inspiration, so I'm going to ask you about two or three sites you love."
-2. **Read the state of the project** so you know where they are: `references/README.md` (any sites and notes yet?), `BRAND.md` (is "The one goal" filled in?), `DESIGN.md` (any [BRACKETS] left?), `app/tokens.css`, `app/directions/` (does it exist?), `content/site.ts`, and whether `DECISIONS.md` exists. If earlier moves are already done, say so ("We finished move 02 last time") and offer to continue from the next one. If they say they want to start over or skip, follow them, but name what they are skipping.
+2. **Read the state of the project** so you know where they are: `taste/` (a taste profile or photos from the taste session? If so, follow "If they bring their taste" above), `references/README.md` (any sites and notes yet?), `BRAND.md` (is "The one goal" filled in?), `DESIGN.md` (any [BRACKETS] left?), `app/tokens.css`, `app/directions/` (does it exist?), `content/site.ts`, and whether `DECISIONS.md` exists. If earlier moves are already done, say so ("We finished move 02 last time") and offer to continue from the next one. If they say they want to start over or skip, follow them, but name what they are skipping.
 3. **Start move 01 by asking for their inspiration.** One question at a time. Wait for each answer. Do not list all the questions at once.
    - Which two or three sites do you love? Any industry is fine. If they have none, suggest 21st.dev, behance.net, craftwork.design, minimal.gallery and siteinspire.com and let them pick.
    - For each one: what do you love about it? The type, the spacing, the photos, the tone, how it feels to scroll.
