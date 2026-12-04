@@ -1,0 +1,90 @@
+# Taste starter (Next.js)
+
+**New here? Read [START-HERE.md](START-HERE.md) first.** It has the steps for Claude in the browser and one prompt to paste.
+
+A blank grey wireframe website, built with Next.js. You restyle it with Claude using
+the 7 moves from "Designing with Taste in the Age of AI". It has four pages (Home,
+About, Services, Contact), no images, no brand and no opinions. The taste has to
+come from you.
+
+Prefer plain HTML with no build step? Use the sibling version:
+https://github.com/OfCourseCreatives/taste-starter-html
+
+## Start here
+
+Full steps, including Claude in the browser, are in [START-HERE.md](START-HERE.md). The short version for Claude Code:
+
+1. Click **Use this template** on GitHub (or fork the repo).
+2. Clone your copy.
+3. Install and run it:
+
+   ```bash
+   npm install
+   npm run dev
+   ```
+
+4. Open http://localhost:3000.
+5. Run `claude` in the folder and say **"start"**. Claude greets you and begins move 01.
+
+You need Node.js 20.9 or newer.
+
+## The 7 moves
+
+Do them in order. Each file in `prompts/` has the prompt to paste and what "done"
+looks like. The full method is in [FRAMEWORK.md](FRAMEWORK.md).
+
+- [ ] 01. [Set the foundation](prompts/01-foundation.md): brand, voice and rules in `BRAND.md` and `DESIGN.md`, then `app/tokens.css`
+- [ ] 02. [Pick one goal](prompts/02-goal.md): the one thing the site must do
+- [ ] 03. [Gather references](prompts/03-references.md): screenshots in `references/`
+- [ ] 04. [Explore, then choose](prompts/04-explore.md): two or three homepage directions
+- [ ] 05. [Use real words](prompts/05-real-words.md): `content/site.ts`
+- [ ] 06. [Review like a creative director](prompts/06-review.md): notes, not vibes, and a phone check
+- [ ] 07. [Approve and ship](prompts/07-ship.md): your yes, a real link, and `DECISIONS.md`
+
+## Where things live
+
+| What | Where |
+| --- | --- |
+| Colours, fonts, sizes, spacing | `app/tokens.css` |
+| Layout and component styles | `app/globals.css` |
+| All the words | `content/site.ts` |
+| Pages | `app/page.tsx`, `app/about`, `app/services`, `app/contact` |
+| Shared pieces | `components/` |
+| Brand brief and design rules | `BRAND.md`, `DESIGN.md` |
+| Contact details for help (read only) | `studio/contact.json` |
+
+The contact form is not connected to anything. It says so on the page. Wiring it to
+an email service is part of move 07.
+
+## Put it online
+
+1. Push your repo to GitHub.
+2. Go to https://vercel.com/new and import the repo.
+3. Click Deploy. Vercel builds it and gives you a link.
+
+After that it deploys on every push.
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Run the site locally |
+| `npm run build` | Make a production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Check the code |
+
+## Need help?
+
+Taylor McGhee at Of Course Creatives can help if you are stuck or want something bigger than this template, such as booking, payments, a full brand or hosting setup.
+
+- Email: hello@ofcoursecreatives.com
+- Book a call: https://cal.com/ofcoursecreatives/30min
+- LinkedIn: https://www.linkedin.com/in/tayloramcghee
+- Website: https://ofcoursecreatives.com
+
+## Credit
+
+Made for the Designing with Taste in the Age of AI workshop by Taylor McGhee, Of
+Course Creatives.
+
+Released under the [MIT License](LICENSE).
