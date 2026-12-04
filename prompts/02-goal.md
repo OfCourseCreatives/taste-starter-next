@@ -1,4 +1,4 @@
-# Move 02: Pick one goal
+# Move 02: Decide the one goal
 
 Decide the one thing the site must do: book a call, sell a product, collect sign-ups. Every design call follows from it. A site with three goals does none of them well.
 

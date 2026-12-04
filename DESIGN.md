@@ -1,8 +1,8 @@
 # Design system
 
-Move 01: set the foundation (the rules before the pages). Fill this in, then make
+Move 03: create your design system (the rules before the pages). Fill this in, then make
 `app/tokens.css` match it. Claude can draft it from `BRAND.md` and your
-references. See `prompts/01-foundation.md`.
+references. See `prompts/03-design-system.md`.
 
 ## Palette
 

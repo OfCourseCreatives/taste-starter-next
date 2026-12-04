@@ -1,6 +1,6 @@
-# Move 03: Gather references
+# Move 01: Collect inspiration
 
-Taste is mostly noticing. Pick two or three sites you love, from any industry, and say what you love about each. Claude borrows the principle, not the pixels.
+Taste is mostly noticing. Pick two or three sites you love, from any industry, and say what you love about each. Claude borrows the principle, not the pixels. This comes first so everything after it has a point of view.
 
 ## Where to look
 
@@ -19,8 +19,8 @@ Screenshot each site and save the files in `references/`. In `references/README.
 ```
 Look at the screenshots in the references/ folder. For each one I wrote what I
 love in references/README.md. Tell me what they have in common. Then name the
-one principle I should borrow from each, in a sentence, and say how it serves
-the goal in BRAND.md. Borrow principles, not pixels. Do not change any files.
+one principle I should borrow from each, in a sentence. Borrow principles, not
+pixels. Do not change any files.
 ```
 
 

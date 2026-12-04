@@ -1,6 +1,6 @@
 # References
 
-Move 03: gather references. Taste is mostly noticing.
+Move 01: collect inspiration. Taste is mostly noticing.
 
 Drop two or three screenshots of sites you love in this folder. They do not need
 to be in your industry. Then note what you love about each one below: the type,
@@ -24,4 +24,4 @@ the spacing, the photos, the tone.
 - Link: [URL]
 - What I love: [WHAT YOU LOVE]
 
-When you are done, open `prompts/03-references.md`.
+When you are done, open `prompts/01-inspiration.md`.

@@ -1,7 +1,7 @@
 /*
   content/site.ts: all the words on the site, in one place.
 
-  This is the file you (or Claude) rewrite in move 05 ("Use real words").
+  This is the file you (or Claude) rewrite in move 05 ("Add your real content").
   Anything in [BRACKETS] is a placeholder that says what belongs there.
   Replace it with a real fact. If you do not have the fact yet, leave the
   brackets so the gap stays visible.

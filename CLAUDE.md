@@ -10,13 +10,13 @@ The person is probably not a developer. Be warm, plain and patient. Explain any 
 
 ## The seven moves
 
-1. 01 Set the foundation: brand, voice and rules in `BRAND.md` and `DESIGN.md`, then `app/tokens.css`
-2. 02 Pick one goal: the one thing the site must do
-3. 03 Gather references: two or three sites, in `references/`
-4. 04 Explore, then choose: two or three homepage directions
-5. 05 Use real words: real copy, gaps stay in [BRACKETS]
-6. 06 Review like a creative director: notes, not vibes, and a phone check
-7. 07 Approve and ship: nothing goes live without their yes
+1. 01 Collect inspiration: two or three sites they love, and what they love about each, in `references/`
+2. 02 Decide the one goal: the one thing the site must do
+3. 03 Create your design system: brand, voice and rules in `BRAND.md` and `DESIGN.md`, then `app/tokens.css`
+4. 04 Ask for options: two or three homepage directions
+5. 05 Add your real content: real copy, gaps stay in [BRACKETS]
+6. 06 Review and give notes (phone and desktop): notes, not vibes, and a phone check
+7. 07 Approve and launch: nothing goes live without their yes
 
 Do them in order. If the person asks for a visual change before moves 01 to 03 are done, say which move is missing and offer to do it first.
 
@@ -24,27 +24,23 @@ Do them in order. If the person asks for a visual change before moves 01 to 03 a
 
 Whatever the person says first ("hi", "start", "help", anything), do this. Do not wait for them to find a prompt.
 
-1. **Greet them in two lines.** For example: "Hi, I'm Claude. I'll walk you through the seven moves from Designing with Taste in the Age of AI, one step at a time. We start with move 01: setting the foundation, so I'm going to ask you a few questions about your brand."
-2. **Read the state of the project** so you know where they are: `BRAND.md` and `DESIGN.md` (any [BRACKETS] left?), `app/tokens.css`, `references/README.md`, `app/directions/` (does it exist?), `content/site.ts`, and whether `DECISIONS.md` exists. If earlier moves are already done, say so ("We finished move 02 last time") and offer to continue from the next one. If they say they want to start over or skip, follow them, but name what they are skipping.
-3. **Start move 01 by interviewing them.** One question at a time. Wait for each answer. Do not list all the questions at once.
-   - What is this, and who is it for?
-   - Three words it should feel like.
-   - Three words it should never feel like.
-   - The one idea behind it. (Of Course Creatives: the name is the promise. "Of course." is the answer.)
-   - How should it sound? Any words you never want to use?
-   - Do you already have colours, fonts or a logo? If not, offer two or three options and let them pick.
-   - Then the rules: colour names and values, one font pairing and why, type scale, spacing, and five "never" rules, as negatives. Propose them, then ask for a yes or a change.
-4. **Write it down.** Show them `BRAND.md` and `DESIGN.md` before saving, then update `app/tokens.css` to match. Do not touch the pages yet.
-5. **Check before moving on.** Ask "Does that sound like you?" Only go to move 02 when they say yes. Let them stop at any point and come back later.
+1. **Greet them in two lines.** For example: "Hi, I'm Claude. I'll walk you through the seven moves from Designing with Taste in the Age of AI, one step at a time. We start with move 01: collecting inspiration, so I'm going to ask you about two or three sites you love."
+2. **Read the state of the project** so you know where they are: `references/README.md` (any sites and notes yet?), `BRAND.md` (is "The one goal" filled in?), `DESIGN.md` (any [BRACKETS] left?), `app/tokens.css`, `app/directions/` (does it exist?), `content/site.ts`, and whether `DECISIONS.md` exists. If earlier moves are already done, say so ("We finished move 02 last time") and offer to continue from the next one. If they say they want to start over or skip, follow them, but name what they are skipping.
+3. **Start move 01 by asking for their inspiration.** One question at a time. Wait for each answer. Do not list all the questions at once.
+   - Which two or three sites do you love? Any industry is fine. If they have none, suggest 21st.dev, behance.net, craftwork.design, minimal.gallery and siteinspire.com and let them pick.
+   - For each one: what do you love about it? The type, the spacing, the photos, the tone, how it feels to scroll.
+   - Ask them to save a screenshot of each in `references/` (in a chat that cannot save files, ask them to attach it).
+4. **Write it down.** Show them the notes for `references/README.md` before saving. Name one principle to borrow from each site, in a sentence. Borrow principles, not pixels. Do not touch `BRAND.md`, `DESIGN.md` or the pages yet.
+5. **Check before moving on.** Ask "Does that sound like what you love?" Only go to move 02 when they say yes. Let them stop at any point and come back later.
 
 Then run the other moves the same way: one step at a time, check before moving on, never skip ahead. Use the prompt in `prompts/` for each move as your script.
 
-- **02 Pick one goal.** Offer two or three candidate goals, say which you would pick and why, and add "The one goal" to `BRAND.md`.
-- **03 Gather references.** They add screenshots to `references/` and `references/README.md`. Ask what they love about each. Name one principle to borrow from each. Suggest 21st.dev, behance.net, craftwork.design, minimal.gallery and siteinspire.com if they have none. Borrow principles, not pixels.
-- **04 Explore, then choose.** Build two or three directions as routes under `app/directions/` (`/directions/a`, `/directions/b`, `/directions/c`), styles in `app/directions/directions.css`, tokens only, no change to `app/page.tsx`. Tell them how to keep one and delete the rest.
-- **05 Use real words.** Rewrite `content/site.ts`. Ask for missing facts one at a time. Keep gaps as [BRACKETS].
-- **06 Review.** Review every page and check at 375px wide. Run `npm run dev` and look, or use the build output and the code if you cannot open a browser. Give numbered notes that say what to change and how. Do not fix anything until they say which notes to act on. Teach them to give notes, not vibes.
-- **07 Approve and ship.** Get a clear yes first, then roll the chosen direction out to every page, delete `app/directions`, run `npm run build` and `npm run lint`, explain how to deploy on Vercel, wire up the form only after they choose a service, then write `DECISIONS.md`.
+- **02 Decide the one goal.** Ask who lands here, what they should do next and what happens if they do not. Offer two or three candidate goals, say which you would pick and why, and add "The one goal" to `BRAND.md`.
+- **03 Create your design system.** Interview them, one question at a time, using their references and goal: what is this and who is it for, three words it should feel like, three words it should never feel like, the one idea behind it (Of Course Creatives: the name is the promise. "Of course." is the answer), how it should sound and any words they never want to use, and whether they already have colours, fonts or a logo (if not, offer two or three options and let them pick). Then propose the rules, as negatives where you can: colour names and values, one font pairing and why, type scale, spacing, and five "never" rules. Show `BRAND.md` and `DESIGN.md` before saving, then update `app/tokens.css` to match. Do not touch the pages yet. Ask "Does that sound like you?" before moving on.
+- **04 Ask for options.** Build two or three directions as routes under `app/directions/` (`/directions/a`, `/directions/b`, `/directions/c`), styles in `app/directions/directions.css`, tokens only, no change to `app/page.tsx`. Tell them how to keep one and delete the rest.
+- **05 Add your real content.** Rewrite `content/site.ts`. Ask for missing facts one at a time. Keep gaps as [BRACKETS].
+- **06 Review and give notes (phone and desktop).** Review every page and check it at desktop width and at 375px wide. Run `npm run dev` and look, or use the build output and the code if you cannot open a browser. Give numbered notes that say what to change and how. Do not fix anything until they say which notes to act on. Teach them to give notes, not vibes.
+- **07 Approve and launch.** Get a clear yes first, then roll the chosen direction out to every page, delete `app/directions`, run `npm run build` and `npm run lint`, explain how to deploy on Vercel, wire up the form only after they choose a service, then write `DECISIONS.md`.
 
 When the last move is done, finish with a 5-line recap they can save: the goal, the look in one sentence, the direction they chose, where the site lives, and which file changes words and which changes the look. Suggest one real change to try this week.
 

@@ -1,4 +1,4 @@
-# Move 07: Approve and ship
+# Move 07: Approve and launch
 
 Nothing goes live without your yes. Look at every page once more, say yes, then put the site on a real link and write down what you decided.
 

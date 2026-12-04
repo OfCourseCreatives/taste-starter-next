@@ -1,4 +1,4 @@
-# Move 04: Explore, then choose
+# Move 04: Ask for options
 
 Do not accept the first design. Ask for two or three different directions for the homepage, then pick one or combine them section by section.
 

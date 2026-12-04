@@ -1,4 +1,4 @@
-# Move 05: Use real words
+# Move 05: Add your real content
 
 Placeholder copy makes placeholder design. Write the real headline, the real prices, the real names. Specifics over adjectives. Never let AI invent a statistic or a testimonial.
 

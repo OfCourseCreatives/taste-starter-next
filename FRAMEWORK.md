@@ -9,27 +9,20 @@ Each move below has what you do, why it matters, and a prompt you can paste. The
 
 ---
 
-## 01. Set the foundation
+## 01. Collect inspiration
 
-**What you do:** Write down the brand, the voice and the rules before any page. Brand in `BRAND.md`. Colours, type, spacing and five "never" rules in `DESIGN.md`. Then the tokens file matches them.
+**What you do:** Pick two or three sites you love, from any industry. Save screenshots in `references/` and write what you love about each. Look at 21st.dev, behance.net, craftwork.design, minimal.gallery and siteinspire.com.
 
-**Why:** Rules stated as negatives keep a design from drifting back to generic. Examples: RPB Law Firm uses two colour families and nothing else, never a gradient. Melanated Beauty Spa uses brown instead of black, square corners, borders and never shadows.
+**Why:** Taste is mostly noticing, so start there. Borrow the principle, not the pixels. Everything after this has a point of view to work from.
 
 **Prompt:**
 
-> Before you design anything, interview me. Ask me one question at a time about
-> who this brand is for, what it should feel like, what it should never feel
-> like, and the one idea behind it. Then ask about my colours, fonts and logo, if
-> I have them. Do not invent anything I did not say.
->
-> When you have enough, write BRAND.md (what it is, who it is for, three "feels
-> like" words, three "never feels like" words, the one idea, voice notes, banned
-> words). Then write DESIGN.md: a colour palette with names and hex values, a font
-> pairing with the reason for it, a type scale, spacing, and five "never" rules.
-> Then update app/tokens.css to match DESIGN.md. Show me each file for a yes before you move
-> on. Do not touch the pages yet.
+> Look at the screenshots in the references/ folder. For each one I wrote what I
+> love in references/README.md. Tell me what they have in common. Then name the
+> one principle I should borrow from each, in a sentence. Borrow principles, not
+> pixels. Do not change any files.
 
-## 02. Pick one goal
+## 02. Decide the one goal
 
 **What you do:** Decide the one thing the site must do: book a call, sell, collect sign-ups.
 
@@ -44,20 +37,29 @@ Each move below has what you do, why it matters, and a prompt you can paste. The
 > sentence and the single main button that serves it. List which of the four
 > pages support it and which do not. Do not change any pages yet.
 
-## 03. Gather references
+## 03. Create your design system
 
-**What you do:** Pick two or three sites you love, from any industry. Save screenshots in `references/` and write what you love about each. Look at 21st.dev, behance.net, craftwork.design, minimal.gallery and siteinspire.com.
+**What you do:** Write down the brand, the voice and the rules before any page, using your inspiration and your goal. Brand in `BRAND.md`. Colours, type, spacing and five "never" rules in `DESIGN.md`. Then the tokens file matches them.
 
-**Why:** Taste is mostly noticing. Borrow the principle, not the pixels.
+**Why:** Rules stated as negatives keep a design from drifting back to generic. Examples: RPB Law Firm uses two colour families and nothing else, never a gradient. Melanated Beauty Spa uses brown instead of black, square corners, borders and never shadows.
 
 **Prompt:**
 
-> Look at the screenshots in the references/ folder. For each one I wrote what I
-> love in references/README.md. Tell me what they have in common. Then name the
-> one principle I should borrow from each, in a sentence, and say how it serves
-> the goal in BRAND.md. Borrow principles, not pixels. Do not change any files.
+> Before you design anything, read references/README.md and "The one goal" in
+> BRAND.md. Then interview me. Ask me one question at a time about who this brand
+> is for, what it should feel like, what it should never feel like, and the one
+> idea behind it. Then ask about my colours, fonts and logo, if I have them. Do
+> not invent anything I did not say.
+>
+> When you have enough, write BRAND.md (what it is, who it is for, three "feels
+> like" words, three "never feels like" words, the one idea, voice notes, banned
+> words). Keep "The one goal" as it is. Then write DESIGN.md: a colour palette
+> with names and hex values, a font pairing with the reason for it, a type scale,
+> spacing, and five "never" rules. Borrow the principles from my references, not
+> the pixels. Then update app/tokens.css to match DESIGN.md. Show me each file for a yes
+> before you move on. Do not touch the pages yet.
 
-## 04. Explore, then choose
+## 04. Ask for options
 
 **What you do:** Ask Claude for two or three different directions for the homepage. Pick one, or combine them section by section.
 
@@ -72,7 +74,7 @@ Each move below has what you do, why it matters, and a prompt you can paste. The
 > When you are done, describe each direction in two sentences and tell me what
 > each one does best for the goal.
 
-## 05. Use real words
+## 05. Add your real content
 
 **What you do:** Write the real headline, the real prices, the real names. Let gaps stay visible in [BRACKETS].
 
@@ -87,7 +89,7 @@ Each move below has what you do, why it matters, and a prompt you can paste. The
 > a fact from me, write it as [IN BRACKETS] so I can see what is missing. Ask me
 > for the missing facts one at a time.
 
-## 06. Review like a creative director
+## 06. Review and give notes (phone and desktop)
 
 **What you do:** Give notes, not vibes. Say what to change and how. Check every page on your phone.
 
@@ -100,12 +102,12 @@ Each move below has what you do, why it matters, and a prompt you can paste. The
 > inconsistency, and the three weakest parts. Number each note and make it a
 > note, not a vibe: say what to change and how.
 >
-> Then check every page at 375px wide. List anything that overlaps, gets cut
+> Then check every page at desktop width (1280px) and at 375px wide. List anything that overlaps, gets cut
 > off, scrolls sideways or has a tap target under 44px.
 >
 > Do not fix anything yet. I will reply with the numbers to act on.
 
-## 07. Approve and ship
+## 07. Approve and launch
 
 **What you do:** Say yes only when you mean it. Then put the site on a real link and write down what you decided.
 

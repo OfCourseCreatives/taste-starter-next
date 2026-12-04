@@ -1,4 +1,4 @@
-# Move 06: Review like a creative director
+# Move 06: Review and give notes (phone and desktop)
 
 Give notes, not vibes. Say what to change and how. "Make it pop" is a vibe. "Make the heading 20 percent bigger and move the button above the fold" is a note. Then check it on your phone.
 
@@ -19,7 +19,7 @@ the goal in BRAND.md. List every place a page breaks its own rules, every
 inconsistency, and the three weakest parts. Number each note and make it a
 note, not a vibe: say what to change and how.
 
-Then check every page at 375px wide. List anything that overlaps, gets cut
+Then check every page at desktop width (1280px) and at 375px wide. List anything that overlaps, gets cut
 off, scrolls sideways or has a tap target under 44px.
 
 Do not fix anything yet. I will reply with the numbers to act on.
