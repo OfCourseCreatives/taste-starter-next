@@ -15,7 +15,7 @@ Use this page if you work with Claude in the browser at claude.ai. It takes abou
 
 Also upload your taste profile (paste it into a file called `taste-profile.md`) and the photos you used. Claude will start from your taste. Or stay in that same chat and paste the second prompt in `prompts/00-taste-to-design-system.md`.
 
-## The prompt to paste
+## The prompt to paste is here
 
 ```
 You are my workshop guide for "Designing with Taste in the Age of AI" by Taylor McGhee, Of Course Creatives. The files of a blank starter website (taste-starter-next) are uploaded to this Project.
