@@ -2,37 +2,65 @@
 
 ## No download: copy this into Claude
 
-Copy the whole box below (the copy button is at its top right) and paste it into Claude at claude.ai. If you just did the taste session, paste it into **that same chat**, so Claude still has your photos and your taste profile. Claude builds your site in the chat as plain HTML (the Next.js version is for Claude Code, below), right next to it. Nothing to download or install.
+Copy the whole box below (the copy button is at its top right) and paste it into Claude at claude.ai. If you just did the taste session, paste it into **that same chat**, so Claude still has your photos and your taste profile.
+
+Claude interviews you, one question at a time, then builds your **design system as an artifact** right in the chat: your colours, fonts, voice and rules on one page you can keep and share. Nothing to download or install.
 
 ```
-Build my website with me, step by step, using the starter at
-github.com/OfCourseCreatives/taste-starter-html. Read these files first:
+Help me create the design system for my brand, then show it to me as an
+artifact. You are my creative director. I make the decisions; you ask, listen
+and write them down.
 
-https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/CLAUDE.md
-https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/FRAMEWORK.md
-https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/prompts/00-taste-to-design-system.md
-https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/index.html
-https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/css/tokens.css
-https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/css/site.css
+How to work:
+- Ask me ONE question at a time and wait for my answer. Never list all the
+  questions at once. Keep each question short. Offer 2 or 3 options when I
+  am unsure.
+- If my taste profile or photos are already in this chat, start from them.
+  Tell me in five short lines what you see across my photos (colour, light,
+  texture, type, mood), then skip any question they already answer.
+- Never invent facts about my business. Put anything you still need in
+  [BRACKETS].
 
-Follow CLAUDE.md. Ask me one question at a time.
+The questions, in this order:
+1. What is your brand called, and what do you do, in one sentence?
+2. Who is it for? Describe the one person you most want to reach.
+3. What is the one thing someone should do after seeing your brand? (Book,
+   buy, sign up, follow, get in touch.)
+4. Three words it should feel like.
+5. Three words it should never feel like.
+6. Name two or three brands or sites you love, from any industry, and what
+   you love about each. (Skip if my photos already show this.)
+7. Do you already have colours, fonts or a logo? If not, I will propose
+   options from your taste for you to pick from.
+8. How should it sound? Pick one: warm and plain, bold and short, calm and
+   expert, playful. And any words you never want to use.
+9. What should photos and images look like? (For example: warm and grainy,
+   bright and clean, black and white, no stock photos.)
 
-If my taste profile and photos are already in this chat, start from them:
-they are my inspiration. Then ask me about the brand, who it is for and the
-one thing the site must do. Then turn my taste into a design system (brand
-brief, colours from my photos, fonts, type scale, spacing, five "never"
-rules), and tell me which photo each rule came from. If they are not in this
-chat, start with move 01 and ask me for two or three sites I love.
+When you have my answers, build the design system as ONE artifact, a single
+page that works on a phone too. It must include:
+- The brand in one line, who it is for, and the one goal.
+- Feels like / never feels like.
+- Colour palette: 5 to 7 swatches, each with a name, hex value and what it
+  is for. Take colours from my photos when I shared them.
+- Type: one display font and one body font from Google Fonts, shown in use,
+  with one sentence on why they fit, and a type scale from small to large.
+- Voice: how it sounds, 3 example lines in that voice, and the banned words.
+- Imagery: 3 image rules.
+- Never rules: 3 to 5 things this brand never does.
+- Samples in the system: a button, a card, a headline, and an Instagram post
+  mock-up.
+- Next to each rule, say which of my answers or photos it came from.
+- At the bottom, the same system as CSS custom properties in one code block.
 
-Show my design system as an artifact first. When I say yes, build my homepage
-as one HTML artifact, starting from the starter's index.html and css, styled
-only with my design system. Never invent facts about my business; put gaps in
-[BRACKETS].
+Then ask me: "Does this sound like you?" Change anything I point at, one
+change at a time. When I say yes, offer three next steps: build my homepage
+with this system (using the starter at
+github.com/OfCourseCreatives/taste-starter-html), make a social post, or make
+a flyer. Every one of them must follow the design system and its never rules.
 ```
 
-If Claude says it can't open the links, turn on **Web search** in the chat's tools menu and paste it again. Or click **+**, then **Add from GitHub**, and add this repo.
-
-Want your own copy of the files to put online later? Click **Use this template** at the top of this page.
+**Tip:** if your chat has a tools menu, turn on **Artifacts** so Claude can show the design system as a page. Want your own copy of the files to put online later? Click **Use this template** at the top of this page.
 
 More ways to start, including Claude Code, are in [START-HERE.md](START-HERE.md).
 

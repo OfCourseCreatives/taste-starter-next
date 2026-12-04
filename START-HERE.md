@@ -1,6 +1,6 @@
 # Start here
 
-**Fastest way: no download.** The README on the repo's GitHub page has one box to copy into Claude. Claude reads the starter straight from GitHub and builds your site in the chat. Use the steps below only if you want the files in a Claude Project.
+**Fastest way: no download.** The README on the repo's GitHub page has one box to copy into Claude. Claude asks you one question at a time and builds your design system as an artifact in the chat, then offers to build your homepage with it. Use the steps below only if you want the files in a Claude Project.
 
 Use this page if you work with Claude in the browser at claude.ai. It takes about five minutes to set up. You do not need to run the site to use Claude in the browser. You can run it later (see the Claude Code section below).
 
