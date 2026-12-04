@@ -33,6 +33,11 @@ export function Footer() {
             </ul>
           </div>
         </div>
+        <p>
+          <Link href={site.footer.designSystemLink.href}>
+            {site.footer.designSystemLink.label}
+          </Link>
+        </p>
         <p className="hint">{site.footer.legal}</p>
       </div>
     </footer>

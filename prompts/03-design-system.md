@@ -18,8 +18,12 @@ with names and hex values, a font pairing with the reason for it, a type scale,
 spacing, and five "never" rules. Borrow the principles from my references, not
 the pixels. Then update app/tokens.css to match DESIGN.md. Show me each file for a yes
 before you move on. Do not touch the pages yet.
+
+Then fill in the design system page (the /design-system route, app/design-system/
+and content/site.ts) and skills/my-brand/SKILL.md from DESIGN.md and
+BRAND.md, and show me the design system page.
 ```
 
 ## Done when:
 
-BRAND.md and DESIGN.md have no [BRACKETS] left, app/tokens.css matches DESIGN.md, no page has been edited, and you read both files and they sound like you. The goal in BRAND.md is still the one you chose in move 02.
+BRAND.md and DESIGN.md have no [BRACKETS] left, app/tokens.css matches DESIGN.md, no page has been edited except the design system page, and you read both files and they sound like you. The goal in BRAND.md is still the one you chose in move 02. The /design-system page shows your real rules, and skills/my-brand/SKILL.md has your rules in it.

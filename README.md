@@ -75,6 +75,12 @@ looks like. The full method is in [FRAMEWORK.md](FRAMEWORK.md).
 - [ ] 06. [Review and give notes (phone and desktop)](prompts/06-review.md): notes, not vibes, and a phone check
 - [ ] 07. [Approve and launch](prompts/07-launch.md): your yes, a real link, and `DECISIONS.md`
 
+## Your design system
+
+- `/design-system` (`app/design-system/`): a page that shows your colours, type, spacing, shape and components. It reads only `app/tokens.css`, so it updates when the tokens change.
+- `skills/my-brand/SKILL.md`: a Claude skill that loads your design system first. Fill it in during move 03.
+- `prompts/08-use-your-system-everywhere.md`: prompts for posts, flyers, emails, decks and a brand sheet that match your system.
+
 ## Where things live
 
 | What | Where |
@@ -84,6 +90,8 @@ looks like. The full method is in [FRAMEWORK.md](FRAMEWORK.md).
 | All the words | `content/site.ts` |
 | Pages | `app/page.tsx`, `app/about`, `app/services`, `app/contact` |
 | Shared pieces | `components/` |
+| Design system page | `app/design-system/` |
+| Brand skill | `skills/my-brand/SKILL.md` |
 | Brand brief and design rules | `BRAND.md`, `DESIGN.md` |
 | Contact details for help (read only) | `studio/contact.json` |
 

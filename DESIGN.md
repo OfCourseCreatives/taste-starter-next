@@ -21,6 +21,12 @@ references. See `prompts/03-design-system.md`.
 - Body font: [FONT NAME]
 - Why this pairing: [ONE SENTENCE. What idea does the type carry?]
 
+## Voice (short version, full version in BRAND.md)
+
+- Sounds like: [3 WORDS]
+- Never sounds like: [3 WORDS]
+- Words we never use: [LIST]
+
 ## Type scale
 
 | Step | Size | Use |

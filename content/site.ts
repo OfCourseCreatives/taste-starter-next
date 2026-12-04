@@ -27,6 +27,26 @@ export type Site = {
     legal: string;
     contactHeading: string;
     exploreHeading: string;
+    designSystemLink: NavLink;
+  };
+  designSystem: {
+    title: string;
+    intro: string;
+    colour: { heading: string; intro: string; hexNote: string };
+    type: { heading: string; intro: string; displayLabel: string; bodyLabel: string; sample: string; scaleLabel: string; scaleSample: string };
+    spacing: { heading: string; intro: string };
+    shape: { heading: string; intro: string; radiusLabel: string; borderLabel: string; dashLabel: string };
+    components: {
+      heading: string;
+      intro: string;
+      primary: string;
+      secondary: string;
+      cardTitle: string;
+      cardText: string;
+      fieldLabel: string;
+    };
+    voice: { heading: string; intro: string; sounds: string; never: string; words: string; note: string };
+    imagery: { heading: string; intro: string; rules: string[]; nevers: string[]; rulesHeading: string; neversHeading: string };
   };
   home: {
     hero: {
@@ -97,6 +117,62 @@ export const site: Site = {
     legal: "[YEAR] [YOUR NAME OR COMPANY]. [LEGAL LINE, if you need one]",
     contactHeading: "Contact",
     exploreHeading: "Pages",
+    designSystemLink: { href: "/design-system", label: "Design system" },
+  },
+
+  designSystem: {
+    title: "Design system",
+    intro: "This page shows your rules. Change the tokens file and it updates.",
+    colour: {
+      heading: "Colour",
+      intro: "One swatch for each colour token.",
+      hexNote: "[HEX]: Claude fills this in from DESIGN.md.",
+    },
+    type: {
+      heading: "Type",
+      intro: "Your display font, your body font and every step of the type scale.",
+      displayLabel: "Display font (--font-display)",
+      bodyLabel: "Body font (--font-body)",
+      sample: "The quick brown fox jumps over the lazy dog.",
+      scaleLabel: "Type scale",
+      scaleSample: "The quick brown fox",
+    },
+    spacing: {
+      heading: "Spacing",
+      intro: "Each bar is as wide as its token.",
+    },
+    shape: {
+      heading: "Shape",
+      intro: "Corners and lines.",
+      radiusLabel: "Corner radius (--radius)",
+      borderLabel: "Border (--border-width)",
+      dashLabel: "Dashed border (--border-dash)",
+    },
+    components: {
+      heading: "Components",
+      intro: "These use the same classes as the real site.",
+      primary: "Primary button",
+      secondary: "Secondary link",
+      cardTitle: "A card",
+      cardText: "Cards hold one idea each. They use the surface, border and radius tokens.",
+      fieldLabel: "A form field",
+    },
+    voice: {
+      heading: "Voice",
+      intro: "How the brand sounds. This mirrors BRAND.md.",
+      sounds: "Sounds like: [3 WORDS].",
+      never: "Never sounds like: [3 WORDS].",
+      words: "Words we never use: [LIST].",
+      note: "Fill this in from the voice notes and banned words in BRAND.md.",
+    },
+    imagery: {
+      heading: "Imagery and never rules",
+      intro: "This mirrors DESIGN.md.",
+      rulesHeading: "Image rules",
+      neversHeading: "Never rules",
+      rules: ["[IMAGE RULE 1]", "[IMAGE RULE 2]", "[IMAGE RULE 3]"],
+      nevers: ["Never [DON'T 1].", "Never [DON'T 2].", "Never [DON'T 3]."],
+    },
   },
 
   home: {
