@@ -1,6 +1,40 @@
 # Taste starter (Next.js)
 
-**New here? Read [START-HERE.md](START-HERE.md) first.** It has the steps for Claude in the browser and one prompt to paste.
+## No download: copy this into Claude
+
+Copy the whole box below (the copy button is at its top right) and paste it into Claude at claude.ai. If you just did the taste session, paste it into **that same chat**, so Claude still has your photos and your taste profile. Claude builds your site in the chat as plain HTML (the Next.js version is for Claude Code, below), right next to it. Nothing to download or install.
+
+```
+Build my website with me, step by step, using the starter at
+github.com/OfCourseCreatives/taste-starter-html. Read these files first:
+
+https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/CLAUDE.md
+https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/FRAMEWORK.md
+https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/prompts/00-taste-to-design-system.md
+https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/index.html
+https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/css/tokens.css
+https://raw.githubusercontent.com/OfCourseCreatives/taste-starter-html/main/css/site.css
+
+Follow CLAUDE.md. Ask me one question at a time.
+
+If my taste profile and photos are already in this chat, start from them:
+they are my inspiration. Then ask me about the brand, who it is for and the
+one thing the site must do. Then turn my taste into a design system (brand
+brief, colours from my photos, fonts, type scale, spacing, five "never"
+rules), and tell me which photo each rule came from. If they are not in this
+chat, start with move 01 and ask me for two or three sites I love.
+
+Show my design system as an artifact first. When I say yes, build my homepage
+as one HTML artifact, starting from the starter's index.html and css, styled
+only with my design system. Never invent facts about my business; put gaps in
+[BRACKETS].
+```
+
+If Claude says it can't open the links, turn on **Web search** in the chat's tools menu and paste it again. Or click **+**, then **Add from GitHub**, and add this repo.
+
+Want your own copy of the files to put online later? Click **Use this template** at the top of this page.
+
+More ways to start, including Claude Code, are in [START-HERE.md](START-HERE.md).
 
 A blank grey wireframe website, built with Next.js. You restyle it with Claude using
 the 7 moves from "Designing with Taste in the Age of AI". It has four pages (Home,
