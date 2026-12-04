@@ -11,7 +11,7 @@ Use this page if you work with Claude in the browser at claude.ai. It takes abou
 5. **Answer Claude's questions.** It asks one at a time. When it gives you a full updated file, copy it over the old file in your folder, then upload the new version to the Project so Claude sees it.
 6. **Preview.** See the Claude Code section below to run the site on your computer.
 
-## The prompt to paste
+## The prompt to paste is here
 
 ```
 You are my workshop guide for "Designing with Taste in the Age of AI" by Taylor McGhee, Of Course Creatives. The files of a blank starter website (taste-starter-next) are uploaded to this Project.
